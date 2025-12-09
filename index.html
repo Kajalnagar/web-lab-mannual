@@ -1,0 +1,118 @@
+
+
+
+  
+Objective: To implement internal and external CSS for webpage styling and layout management. Question: Design a Portfolio Web Page using HTML and CSS. The page should include a navigation bar, project showcase section, and contact form. Use CSS selectors, colors, borders, backgrounds, and font properties to enhance presentation. Implement Flexbox or CSS Grid to arrange the portfolio items neatly in rows and columns. Use hover effects for interactivity and ensure responsive layout for different screen sizes.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kajal Portfolio</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    
+</head>
+
+<body>
+
+    
+  <header>
+    <nav class="navbar">
+      <div class="logo">Kajal Nagar</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    
+     <section class="hero">
+    <div class="hero-content">
+      <h1>Hello, I'm <span>Kajal Nagar</span></h1>
+      <p>A passionate web developer from KIET College.</p>
+      <a href="#contact" class="btn"></a>
+    </div>
+  </section>
+
+    
+    <section id="about" class="section">
+        <h2>About Me</h2>
+
+        <div class="about-container">
+            <p>
+                I am a student at KIET College, passionate about building creative and 
+                functional websites. Skilled in HTML, CSS, JavaScript, and modern frameworks.
+            </p>
+        </div>
+    </section>
+
+   
+    <section id="skills" class="section">
+        <h2>Skills</h2>
+
+        <div class="skills-box">
+            <div class="skills-grid">
+                <div class="skill-card">HTML5</div>
+                <div class="skill-card">CSS3</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Operating System</div>
+                <div class="skill-card">C</div>
+                <div class="skill-card">Java</div>
+            </div>
+        </div>
+    </section>
+
+ 
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio showcasing my skills and projects.</p>
+      </div>
+      <div class="project-card">
+        <h3>College Project</h3>
+        <p>Developed a mini project during my college coursework.</p>
+      </div>
+    
+    </div>
+  </section>
+
+  >
+  <section id="contact" class="section bg-light">
+    <h2>Contact Me</h2>
+     <h2>CONTACT INFORMATION</h2>
+
+    <p title="contact">
+        Email: 
+        <a href="mailto:NAGARKAJAL420@GMAIL.COM">NAGARKAJAL420@GMAIL.COM</a>
+    </p>
+
+    <p title="contact">
+        LinkedIn: 
+        <a href="https://www.linkedin.com/in/kajal-nagar-520641385/" target="_blank">
+            LinkedIn Profile
+        </a>
+    </p>
+
+    <p title="contact">
+        GitHub: 
+        <a href="https://github.com/Kajalnagar" target="_blank">GitHub Link</a>
+    </p>
+</section>
+  </section>
+
+ 
+  <footer>
+    <p>© 2025 Kajal | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
